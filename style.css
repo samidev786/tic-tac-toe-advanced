@@ -1,0 +1,124 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Heading */
+#heading{
+    text-align: center;
+    font-size: 3rem;
+    margin: 2rem;
+    color: #1a1a2e;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+/* Mode Selection */
+.mode-selection{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1rem;
+}
+.mode-selection button{
+    padding: 0.8rem 2rem;
+    font-size: 1rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #1f4068;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+.mode-selection button:hover{
+    background: #162447;
+    transform: scale(1.05);
+}
+
+/* Player Turn Indicator */
+#turn{
+    text-align: center;
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: #162447;
+}
+
+/* Game Board */
+.box{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 50%;
+    margin: auto;
+}
+.box button{
+    width: 30%;
+    height: 150px;
+    font-size: 3rem;
+    background: #e43f5a;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.box button:hover{
+    background: #ff6b81;
+    transform: scale(1.05);
+}
+.box button:disabled{
+    cursor: not-allowed;
+    background: #a4b0be;
+}
+
+/* Result */
+#result{
+    text-align: center;
+    margin: 1.5rem 0;
+    font-size: 1.8rem;
+    color: #ff6b81;
+    font-weight: bold;
+}
+
+/* Action Buttons */
+.actions{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+.actions button{
+    padding: 0.8rem 2rem;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #1f4068;
+    color: #fff;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+.actions button:hover{
+    background: #162447;
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:844px){
+    .box{
+        width: 80%;
+    }
+    .box button{
+        height: 100px;
+        font-size: 2.2rem;
+    }
+    .mode-selection, .actions{
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
+}

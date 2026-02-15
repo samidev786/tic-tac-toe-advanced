@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1 id="heading">Tic Tac Toe</h1>
+
+    <!-- Mode Selection -->
+    <div class="mode-selection">
+      <button id="singlePlayer" class="modeBtn" onclick="playerToPlayerFunc(this)">Player to Player 🤖</button>
+      <button id="multiPlayer" style="box-shadow: 0px 0px 10px red;" class="modeBtn" onclick="playerToCompFunc(this)">Player to Computer 👥</button>
+    </div>
+
+    <!-- Player Turn Indicator -->
+    <h2 id="turn">turn: X</h2>
+
+    <!-- Game Board -->
+    <div class="box">
+      <button class="gameBtn"></button>
+      <button class="gameBtn"></button>
+      <button class="gameBtn"></button>
+      <button class="gameBtn"></button>
+      <button class="gameBtn"></button>
+      <button class="gameBtn"></button>
+      <button class="gameBtn"></button>
+      <button class="gameBtn"></button>
+      <button class="gameBtn"></button>
+    </div>
+
+    <!-- Result -->
+    <h2 id="result"></h2>
+
+    <!-- Action Buttons -->
+    <div class="actions">
+      <button id="undo">Undo ⏪</button>
+      <button id="restart">Restart 🔄</button>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
